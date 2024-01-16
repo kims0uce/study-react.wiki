@@ -4,6 +4,6 @@
 
 🐉 목표 : 프론트 개발자라고 말할 수 있는 사람이 되자
 
-🐲 교재 : 유데미 강의
+🐲 교재 : 유데미 강의 ([【한글자막】 React 완벽 가이드 with Redux, Next.js, TypeScript](https://samsungcic.udemy.com/course/best-react/))
 
 ⚪️ 일시 : 매주 월요일 19층과 20층 그 어딘가
